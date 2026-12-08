@@ -1,9 +1,9 @@
 {
   "last_seen_race_count": 0,
   "last_status": "waiting",
-  "last_checked_at": "2026-12-01T08:40:27Z",
+  "last_checked_at": "2026-12-08T06:12:51Z",
   "latest": {
-    "checked_at": "2026-12-01T08:40:27Z",
+    "checked_at": "2026-12-08T06:12:51Z",
     "champion_version": "base-1.12-calibrated",
     "total_settled_races": 0,
     "new_races_since_last_evaluation": 0,
